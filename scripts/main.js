@@ -169,7 +169,6 @@
     "exp-rc": "courses",
     "exp-rect": "courses",
     "exp-hall": "courses",
-    "exp-pol": "courses",
     "exp-bjt": "courses",
     "exp-opamp": "courses",
     furina: "misc",

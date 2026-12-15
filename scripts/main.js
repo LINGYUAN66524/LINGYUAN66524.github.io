@@ -162,6 +162,7 @@
     "exp-va": "courses",
     "exp-src": "courses",
     "exp-ac": "courses",
+    "exp-tune": "courses",
     "exp-tc": "courses",
     "exp-hys": "courses",
     "exp-young": "courses",

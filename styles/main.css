@@ -563,16 +563,32 @@ body.lightbox-open { overflow: hidden; }
 }
 .md-comment__body p { margin: 0.35rem 0; }
 
-/* 评语条目：不再套文件行的卡片样式，整体比报告条窄一圈 */
-.md-filelist li.md-comment-item {
+/* 报告条目：每条报告与它的评语嵌套在同一个 <li> 里，评语不会随插入新报告而错位。
+   外层 li 只做容器，卡片样式落在内层 .md-filelist__row 上；评语整体比报告条窄一圈。 */
+.md-filelist li.md-filelist__item {
   display: block;
   padding: 0;
   border: 0;
   background: none;
-  margin: 0.15rem 1.5rem 0.85rem;
+  margin-bottom: 0.5rem;
 }
-.md-comment-item::before,
-.md-comment-item::after { content: none; }
+.md-filelist li.md-filelist__item:active { background: none; }
+.md-filelist__row {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--md-border);
+  border-radius: 0;
+  background: var(--md-bg);
+  transition: background-color 0.12s;
+}
+.md-filelist__row:active { background: var(--md-bg-code); }
+.md-filelist li.md-filelist__item > .md-comment {
+  margin: 0.15rem 1.5rem 0.35rem;
+}
+[data-theme="dark"] .md-filelist li.md-filelist__item { background: none; }
+[data-theme="dark"] .md-filelist__row { background: #1a1c2b; }
 
 /* 交互只做点按反馈，不做悬停位移、放大、发光 */
 .md-nav__link:active,

@@ -26,7 +26,7 @@ LINGYUAN66524.github.io/
 ## 怎么改内容
 
 - **站名**：改四个页面的 `.md-header__title`（四页保持一致）。
-- **新增课程条目**：照 `courses.html` 里的 `<ul class="md-filelist">` 抄一条 `<li>`，id 用 `exp-xxx`，同时在页面左侧导航里补一条 `<a href="#exp-xxx">`（其他页面的侧栏要写 `courses.html#exp-xxx`）。
+- **新增课程条目**：照 `courses.html` 里的 `<ul class="md-filelist">` 抄一条 `<li>`（`class="md-filelist__item"`，内含 `.md-filelist__row` 与可选的 `.md-comment`），id 用 `exp-xxx`，同时在页面左侧导航里补一条 `<a href="#exp-xxx">`（其他页面的侧栏要写 `courses.html#exp-xxx`）。教师评语必须放在该报告自己的 `<li>` 内部，不要再作为独立的 `<li>` 并列，否则插入新报告时会错位。
 - **新增页面**：复制任一页的 `<header>`、`<aside>`、`<footer>` 三段，改 `<title>` 和正文；顶部标签栏的 `is-active` 只留当前页一个。
 - **上传资料**：文件丢进 `files/`，再用相对路径链接，例如 `files/你的文件.pdf`。
 - **配色**：改 `styles/main.css` 顶部的 `:root`，四色取自芙宁娜官方色卡（近黑深蓝 / 深靛蓝 / 亮水蓝 / 浅灰蓝）。
